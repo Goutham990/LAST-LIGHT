@@ -2,8 +2,6 @@
 
 A browser-based project published through GitHub Pages.
 
-**Live site:** https://goutham990.github.io/LAST-LIGHT/  
-**Repository:** https://github.com/Goutham990/LAST-LIGHT
 
 ---
 
